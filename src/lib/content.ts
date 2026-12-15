@@ -251,8 +251,9 @@ export const stories: Story[] = [
     id: "story-uni-jewelry",
     name: "จิว",
     category: "university",
-    institution: "มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าธนบุรี (บางมด)",
-    faculty: "เทคโนโลยีสารสนเทศ (IT บางมด)",
+    institution: "ติด 3 โครงการชั้นนำ (มจธ. บางมด / มก. บางเขน)",
+    faculty:
+      "วิศวกรรมคอมพิวเตอร์ (นานาชาติ) มจธ. · IT SIT มจธ. · วิศวกรรมซอฟต์แวร์และความรู้ (นานาชาติ) มก. บางเขน",
     quote: "",
     image: "/images/students/njew.webp",
     url: "",

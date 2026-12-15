@@ -648,7 +648,7 @@ const DataFB: FBPage[] = [
       '"เปลี่ยนไอเดียให้กลายเป็นโซลูชันที่จับต้องได้ พี่ ๆ ช่วยแนะนำกระบวนการคิดและพัฒนาผลงานจนคว้ารางวัลชนะเลิศอันดับ 1 และต่อยอดสู่โปรเจกต์จริง"',
     name: "น้องจิวเวอรี่",
     social:
-      "สอบติดเทคโนโลยีสารสนเทศ (IT) มจธ. บางมด · 1st Place Change Innovation Award 2026 · เหรียญทอง Young Innovator Hackathon 2025",
+      "สอบติดวิศวะคอมฯ (นานาชาติ) มจธ. · IT SIT มจธ. · SKE (นานาชาติ) มก. บางเขน · 1st Place Change Innovation Award 2026 · เหรียญทอง Young Innovator Hackathon 2025",
     image: "/images/students/njew.webp",
   },
   {
